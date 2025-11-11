@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ambiente 360 Manual</title>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+  <!-- Frente -->
+  <a-plane src="frente.jpg" position="0 0 -5" rotation="0 0 0" width="10" height="10"></a-plane>
+
+  <!-- Trás -->
+  <a-plane src="tras.jpg" position="0 0 5" rotation="0 180 0" width="10" height="10"></a-plane>
+
+  <!-- Direita -->
+  <a-plane src="direita.jpg" position="5 0 0" rotation="0 -90 0" width="10" height="10"></a-plane>
+
+  <!-- Esquerda -->
+  <a-plane src="esquerda.jpg" position="-5 0 0" rotation="0 90 0" width="10" height="10"></a-plane>
+
+  <!-- Cima -->
+  <a-plane src="cima.jpg" position="0 5 0" rotation="90 0 0" width="10" height="10"></a-plane>
+
+  <!-- Baixo -->
+  <a-plane src="baixo.jpg" position="0 -5 0" rotation="-90 0 0" width="10" height="10"></a-plane>
+
+  <!-- Câmera -->
+  <a-camera wasd-controls-enabled="false" look-controls="true"></a-camera>
+</a-scene>
+  </body>
+</html>
